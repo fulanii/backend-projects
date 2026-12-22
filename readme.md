@@ -2,6 +2,10 @@
 
 A collection of backend projects and practice exercises I've built to go deeper on backend engineering: APIs, databases, concurrency, distributed systems, and reliability. Bigger projects live in their own repos; smaller exercises live in folders here.
 
+## Why I build these by hand
+
+I use AI tools in my day-to-day work, but not to write the code here. These projects are for learning, so I write the code, track down the bugs and dig through the docs myself. I want to understand how these systems work and why they break, not just have a working repo.
+
 ## Projects
 
 | Project | What it is | Stack | Status |
