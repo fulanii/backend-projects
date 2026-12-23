@@ -11,7 +11,7 @@ I use AI tools in my day-to-day work, but not to write the code here. These proj
 | Project | What it is | Stack | Status |
 |---------|------------|-------|--------|
 | [Durable Payments Pipeline](https://github.com/fulanii/temporal-project) | Payment workflows that retry failed steps, refund automatically when an order can't be completed, and resume after crashes | Python, Temporal, FastAPI | ✅ Done |
-| [Race-Condition Wallet](https://github.com/fulanii/Race-Condition-Wallet) | Concurrent money transfers made safe with transactions and row locks | Python, PostgreSQL | ✅ Done |
+| [Race-Condition Wallet](https://github.com/fulanii/Race-Condition-Wallet) | Concurrent money transfers made safe with transactions and row locks | Python, DRF, PostgreSQL | ✅ Done |
 | Job Queue in Go | Worker pool with retries, backoff and graceful shutdown | Go | 🔜 Planned |
 | Durable AI Agent | AI agent that calls tools, survives crashes and waits for human approval | Python, Temporal | 🔜 Planned |
 | Kafka Mini Ledger | Event-driven ledger that updates balances exactly once | Python, Kafka | 🔜 Planned |
